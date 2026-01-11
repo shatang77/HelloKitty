@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Kitty 商品 - 可爱少女主题网站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/kitty8.jpg" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">💖 Hello Kitty World</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li class="dropdown">
+                    <a href="products.html">商品 ⌵</a>
+                    <div class="dropdown-content">
+                        <a href="products.html">全部商品</a>
+                        <a href="products.html?category=plush">毛绒玩具</a>
+                        <a href="products.html?category=accessories">配饰</a>
+                        <a href="products.html?category=stationery">文具</a>
+                    </div>
+                </li>
+                <li><a href="gallery.html">画廊</a></li>
+                <li><a href="video.html">视频</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="special.html">特别活动</a></li>
+                <li><a href="cart.html">购物车</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item">
+                <img src="images/banner2.jpg" alt="Hello Kitty 商品展示">
+                <div class="carousel-caption">
+                    <h2>精选商品集合</h2>
+                    <p>发现最可爱的Hello Kitty商品</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/product-collection.jpg" alt="Hello Kitty 商品">
+                <div class="carousel-caption">
+                    <h2>品质保证</h2>
+                    <p>每一件商品都经过精心挑选</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner3.jpg" alt="特别优惠">
+                <div class="carousel-caption">
+                    <h2>限时特惠</h2>
+                    <p>精选商品5折起</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-controls carousel-prev">❮</button>
+        <button class="carousel-controls carousel-next">❯</button>
+        <div class="carousel-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+    </div>
+
+    <main class="container">
+        <section>
+            <h2 class="section-title">🛍️ Hello Kitty 商品</h2>
+            
+            <div style="margin-bottom: 40px; text-align: center;">
+                <input type="text" id="searchInput" placeholder="搜索商品..." style="
+                    width: 100%;
+                    max-width: 500px;
+                    padding: 15px 25px;
+                    border: 3px solid #FFD1EA;
+                    border-radius: 30px;
+                    font-size: 16px;
+                    outline: none;
+                    transition: all 0.3s ease;
+                " onkeyup="searchProducts(this.value)">
+            </div>
+
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">全部商品</button>
+                <button class="filter-btn" data-filter="plush">毛绒玩具</button>
+                <button class="filter-btn" data-filter="accessories">配饰</button>
+                <button class="filter-btn" data-filter="stationery">文具</button>
+                <button class="filter-btn" data-filter="home">家居用品</button>
+                <button class="filter-btn" data-filter="bags">包包</button>
+            </div>
+
+            <div id="searchResults"></div>
+
+            <div class="product-grid">
+                <div class="product-card" data-category="plush">
+                    <img src="images/kitty1.jpg" alt="可爱Hello Kitty毛绒玩具">
+                    <div class="product-info">
+                        <h3 class="product-title">超萌Hello Kitty毛绒玩具</h3>
+                        <p class="product-price">¥128</p>
+                        <p class="product-description">超柔软的Hello Kitty毛绒玩具，抱着它就像抱着温暖的小天使。</p>
+                        <button class="btn add-to-cart" data-id="1" data-name="超萌Hello Kitty毛绒玩具" data-price="128" data-image="images/kitty1.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <img src="images/kitty2.jpg" alt="粉色Hello Kitty配饰">
+                    <div class="product-info">
+                        <h3 class="product-title">粉色Hello Kitty配饰套装</h3>
+                        <p class="product-price">¥89</p>
+                        <p class="product-description">精美的Hello Kitty配饰套装，包含发夹、项链和手链。</p>
+                        <button class="btn add-to-cart" data-id="2" data-name="粉色Hello Kitty配饰套装" data-price="89" data-image="images/kitty2.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="stationery">
+                    <img src="images/kitty9.jpg" alt="Hello Kitty文具套装">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty文具套装</h3>
+                        <p class="product-price">¥68</p>
+                        <p class="product-description">可爱的Hello Kitty文具套装，包含笔记本、笔、贴纸等。</p>
+                        <button class="btn add-to-cart" data-id="3" data-name="Hello Kitty文具套装" data-price="68" data-image="images/kitty9.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <img src="images/kitty4.jpg" alt="Hello Kitty手机壳">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty手机保护壳</h3>
+                        <p class="product-price">¥45</p>
+                        <p class="product-description">精美的Hello Kitty手机保护壳，保护手机同时展现可爱品味。</p>
+                        <button class="btn add-to-cart" data-id="4" data-name="Hello Kitty手机保护壳" data-price="45" data-image="images/kitty4.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bags">
+                    <img src="images/kitty13.jpg" alt="Hello Kitty背包">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty可爱背包</h3>
+                        <p class="product-price">¥198</p>
+                        <p class="product-description">时尚的Hello Kitty背包，容量大，设计精美。</p>
+                        <button class="btn add-to-cart" data-id="5" data-name="Hello Kitty可爱背包" data-price="198" data-image="images/kitty13.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="home">
+                    <img src="images/kitty6.jpg" alt="Hello Kitty家居装饰">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty家居装饰品</h3>
+                        <p class="product-price">¥158</p>
+                        <p class="product-description">精美的Hello Kitty家居装饰品，为房间增添温馨可爱的氛围。</p>
+                        <button class="btn add-to-cart" data-id="6" data-name="Hello Kitty家居装饰品" data-price="158" data-image="images/kitty6.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="plush">
+                    <img src="images/kitty3.jpg" alt="Hello Kitty抱枕">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty可爱抱枕</h3>
+                        <p class="product-price">¥88</p>
+                        <p class="product-description">超柔软的Hello Kitty抱枕，完美的午睡伴侣。</p>
+                        <button class="btn add-to-cart" data-id="7" data-name="Hello Kitty可爱抱枕" data-price="88" data-image="images/kitty3.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <img src="images/kitty5.jpg" alt="Hello Kitty钥匙扣">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty钥匙扣套装</h3>
+                        <p class="product-price">¥35</p>
+                        <p class="product-description">可爱的Hello Kitty钥匙扣，多种款式可选。</p>
+                        <button class="btn add-to-cart" data-id="8" data-name="Hello Kitty钥匙扣套装" data-price="35" data-image="images/kitty5.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="stationery">
+                    <img src="images/kitty10.jpg" alt="Hello Kitty笔袋">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty笔袋</h3>
+                        <p class="product-price">¥42</p>
+                        <p class="product-description">精美的Hello Kitty笔袋，容量大，设计可爱。</p>
+                        <button class="btn add-to-cart" data-id="9" data-name="Hello Kitty笔袋" data-price="42" data-image="images/kitty10.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bags">
+                    <img src="images/kitty11.jpg" alt="Hello Kitty手提包">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty手提包</h3>
+                        <p class="product-price">¥168</p>
+                        <p class="product-description">时尚的Hello Kitty手提包，适合日常使用。</p>
+                        <button class="btn add-to-cart" data-id="10" data-name="Hello Kitty手提包" data-price="168" data-image="images/kitty11.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="home">
+                    <img src="images/kitty7.jpg" alt="Hello Kitty杯子">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty马克杯</h3>
+                        <p class="product-price">¥58</p>
+                        <p class="product-description">可爱的Hello Kitty马克杯，让喝水也变得有趣。</p>
+                        <button class="btn add-to-cart" data-id="11" data-name="Hello Kitty马克杯" data-price="58" data-image="images/kitty7.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="plush">
+                    <img src="images/kitty12.jpg" alt="Hello Kitty挂件">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty迷你挂件</h3>
+                        <p class="product-price">¥25</p>
+                        <p class="product-description">小巧可爱的Hello Kitty挂件，可以挂在包包上。</p>
+                        <button class="btn add-to-cart" data-id="12" data-name="Hello Kitty迷你挂件" data-price="25" data-image="images/kitty12.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <img src="images/kitty14.jpg" alt="Hello Kitty发饰">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty发饰套装</h3>
+                        <p class="product-price">¥38</p>
+                        <p class="product-description">多款Hello Kitty发饰，让你每天都能变换造型。</p>
+                        <button class="btn add-to-cart" data-id="13" data-name="Hello Kitty发饰套装" data-price="38" data-image="images/kitty14.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="stationery">
+                    <img src="images/kitty15.jpg" alt="Hello Kitty笔记本">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty精装笔记本</h3>
+                        <p class="product-price">¥32</p>
+                        <p class="product-description">精美的Hello Kitty笔记本，记录美好生活。</p>
+                        <button class="btn add-to-cart" data-id="14" data-name="Hello Kitty精装笔记本" data-price="32" data-image="images/kitty15.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="home">
+                    <img src="images/kitty16.jpg" alt="Hello Kitty抱枕毯">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty抱枕毯</h3>
+                        <p class="product-price">¥128</p>
+                        <p class="product-description">多功能Hello Kitty抱枕毯，展开是毯子，收起是抱枕。</p>
+                        <button class="btn add-to-cart" data-id="15" data-name="Hello Kitty抱枕毯" data-price="128" data-image="images/kitty16.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bags">
+                    <img src="images/kitty17.jpg" alt="Hello Kitty钱包">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty长款钱包</h3>
+                        <p class="product-price">¥98</p>
+                        <p class="product-description">精美的Hello Kitty钱包，多卡位设计，实用又美观。</p>
+                        <button class="btn add-to-cart" data-id="16" data-name="Hello Kitty长款钱包" data-price="98" data-image="images/kitty17.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="plush">
+                    <img src="images/kitty18.jpg" alt="Hello Kitty公仔">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty限定公仔</h3>
+                        <p class="product-price">¥188</p>
+                        <p class="product-description">限量版的Hello Kitty公仔，收藏价值高。</p>
+                        <button class="btn add-to-cart" data-id="17" data-name="Hello Kitty限定公仔" data-price="188" data-image="images/kitty18.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories">
+                    <img src="images/kitty19.jpg" alt="Hello Kitty手链">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty精致手链</h3>
+                        <p class="product-price">¥78</p>
+                        <p class="product-description">精美的Hello Kitty手链，衬托出你的优雅气质。</p>
+                        <button class="btn add-to-cart" data-id="18" data-name="Hello Kitty精致手链" data-price="78" data-image="images/kitty19.jpg">加入购物车</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>💖 Hello Kitty World</h3>
+                    <p>致力于为每一位Hello Kitty粉丝提供最优质的商品和服务，让可爱与温暖充满你的生活。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <p><a href="index.html">首页</a></p>
+                    <p><a href="products.html">商品</a></p>
+                    <p><a href="about.html">关于我们</a></p>
+                    <p><a href="special.html">特别活动</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>客户服务</h3>
+                    <p><a href="#">联系我们</a></p>
+                    <p><a href="#">配送说明</a></p>
+                    <p><a href="#">退换政策</a></p>
+                    <p><a href="#">常见问题</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <p>获取最新商品和优惠信息</p>
+                    <p style="margin-top: 10px;">
+                        <span style="margin-right: 15px;">📧</span>
+                        <span style="margin-right: 15px;">📱</span>
+                        <span style="margin-right: 15px;">💌</span>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hello Kitty World. 充满爱与温暖的世界 💕</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <div class="toast" id="toast">商品已添加到购物车！</div>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const category = urlParams.get('category');
+            
+            if (category) {
+                const filterBtns = document.querySelectorAll('.filter-btn');
+                filterBtns.forEach(btn => {
+                    btn.classList.remove('active');
+                    if (btn.getAttribute('data-filter') === category) {
+                        btn.classList.add('active');
+                        
+                        const productCards = document.querySelectorAll('.product-card');
+                        productCards.forEach(card => {
+                            if (card.getAttribute('data-category') === category) {
+                                card.style.display = 'block';
+                            } else {
+                                card.style.display = 'none';
+                            }
+                        });
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

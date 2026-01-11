@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>特别活动 - Hello Kitty 可爱少女主题网站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/kitty8.jpg" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">💖 Hello Kitty World</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li class="dropdown">
+                    <a href="products.html">商品 ⌵</a>
+                    <div class="dropdown-content">
+                        <a href="products.html">全部商品</a>
+                        <a href="products.html?category=plush">毛绒玩具</a>
+                        <a href="products.html?category=accessories">配饰</a>
+                        <a href="products.html?category=stationery">文具</a>
+                    </div>
+                </li>
+                <li><a href="gallery.html">画廊</a></li>
+                <li><a href="video.html">视频</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="special.html">特别活动</a></li>
+                <li><a href="cart.html">购物车</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item">
+                <img src="images/banner3.jpg" alt="特别活动">
+                <div class="carousel-caption">
+                    <h2>特别活动进行中</h2>
+                    <p>限时优惠，精彩不容错过</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner1.jpg" alt="节日庆典">
+                <div class="carousel-caption">
+                    <h2>节日庆典</h2>
+                    <p>与Hello Kitty一起庆祝</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner2.jpg" alt="限时优惠">
+                <div class="carousel-caption">
+                    <h2>限时优惠</h2>
+                    <p>精选商品5折起</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-controls carousel-prev">❮</button>
+        <button class="carousel-controls carousel-next">❯</button>
+        <div class="carousel-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+    </div>
+
+    <main class="container">
+        <section>
+            <h2 class="section-title">🎉 Hello Kitty 特别活动</h2>
+            
+            <div class="special-banner">
+                <h2 style="font-family: 'Dancing Script', cursive; font-size: 48px; margin-bottom: 20px;">🎁 新年特别活动</h2>
+                <p style="font-size: 20px; margin-bottom: 30px;">2026年新年快乐！Hello Kitty陪你迎接新的一年</p>
+                
+                <div class="countdown-timer" data-target-date="2026-02-01T00:00:00">
+                    <div class="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number">30</span>
+                            <span class="countdown-label">天</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number">12</span>
+                            <span class="countdown-label">时</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number">45</span>
+                            <span class="countdown-label">分</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number">20</span>
+                            <span class="countdown-label">秒</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <p style="font-size: 16px; opacity: 0.9; margin-bottom: 30px;">距离活动结束还有</p>
+                <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                    <button class="btn" style="background: rgba(255, 255, 255, 0.2); border: 2px solid #FFFFFF; font-size: 16px;" onclick="showToast('活动详情即将公布！')">
+                        🎊 查看详情
+                    </button>
+                    <button class="btn" style="background: rgba(255, 255, 255, 0.2); border: 2px solid #FFFFFF; font-size: 16px;" onclick="showToast('分享成功！')">
+                        💌 分享给朋友
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3 style="color: #FF85B3; font-size: 28px; margin-bottom: 30px; text-align: center;">🛍️ 限时特惠商品</h3>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div style="position: absolute; top: 10px; left: 10px; background: #FF5757; color: #FFFFFF; padding: 5px 10px; border-radius: 15px; font-size: 12px; font-weight: bold; z-index: 10;">限时5折</div>
+                    <img src="images/kitty1.jpg" alt="Hello Kitty新年礼盒">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty新年限定礼盒</h3>
+                        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                            <p class="product-price" style="text-decoration: line-through; color: #8D6E63;">¥299</p>
+                            <p class="product-price" style="color: #FF5757; font-size: 24px;">¥149</p>
+                        </div>
+                        <p class="product-description">新年限定版礼盒，包含多款精美商品，送礼自用两相宜。</p>
+                        <button class="btn add-to-cart" data-id="special1" data-name="Hello Kitty新年限定礼盒" data-price="149" data-image="images/kitty1.jpg">立即抢购</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div style="position: absolute; top: 10px; left: 10px; background: #FF85B3; color: #FFFFFF; padding: 5px 10px; border-radius: 15px; font-size: 12px; font-weight: bold; z-index: 10;">买二送一</div>
+                    <img src="images/kitty2.jpg" alt="Hello Kitty配饰套装">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty配饰套装</h3>
+                        <p class="product-price">¥89</p>
+                        <p class="product-description">精美配饰套装，买二送一活动进行中，机会难得。</p>
+                        <button class="btn add-to-cart" data-id="special2" data-name="Hello Kitty配饰套装" data-price="89" data-image="images/kitty2.jpg">加入购物车</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div style="position: absolute; top: 10px; left: 10px; background: #FFB6D9; color: #FFFFFF; padding: 5px 10px; border-radius: 15px; font-size: 12px; font-weight: bold; z-index: 10;">新品上市</div>
+                    <img src="images/kitty3.jpg" alt="Hello Kitty限定公仔">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty限定公仔</h3>
+                        <p class="product-price">¥188</p>
+                        <p class="product-description">限量发行的特别版公仔，收藏价值极高，数量有限。</p>
+                        <button class="btn add-to-cart" data-id="special3" data-name="Hello Kitty限定公仔" data-price="188" data-image="images/kitty3.jpg">立即收藏</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div style="position: absolute; top: 10px; left: 10px; background: #FFD1EA; color: #5D4037; padding: 5px 10px; border-radius: 15px; font-size: 12px; font-weight: bold; z-index: 10;">会员专享</div>
+                    <img src="images/kitty4.jpg" alt="Hello Kitty会员礼包">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty会员专享礼包</h3>
+                        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                            <p class="product-price" style="text-decoration: line-through; color: #8D6E63;">¥399</p>
+                            <p class="product-price" style="color: #FF85B3; font-size: 24px;">¥199</p>
+                        </div>
+                        <p class="product-description">会员专享超值礼包，包含多款精选商品。</p>
+                        <button class="btn add-to-cart" data-id="special4" data-name="Hello Kitty会员专享礼包" data-price="199" data-image="images/kitty4.jpg">会员购买</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div style="position: absolute; top: 10px; left: 10px; background: #FF5757; color: #FFFFFF; padding: 5px 10px; border-radius: 15px; font-size: 12px; font-weight: bold; z-index: 10;">秒杀</div>
+                    <img src="images/kitty5.jpg" alt="Hello Kitty秒杀商品">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty秒杀商品</h3>
+                        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                            <p class="product-price" style="text-decoration: line-through; color: #8D6E63;">¥158</p>
+                            <p class="product-price" style="color: #FF5757; font-size: 24px;">¥79</p>
+                        </div>
+                        <p class="product-description">限时秒杀，每日限量，先到先得，售完即止。</p>
+                        <button class="btn add-to-cart" data-id="special5" data-name="Hello Kitty秒杀商品" data-price="79" data-image="images/kitty5.jpg">秒杀抢购</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div style="position: absolute; top: 10px; left: 10px; background: #FFB6D9; color: #FFFFFF; padding: 5px 10px; border-radius: 15px; font-size: 12px; font-weight: bold; z-index: 10;">满减</div>
+                    <img src="images/kitty6.jpg" alt="Hello Kitty满减活动">
+                    <div class="product-info">
+                        <h3 class="product-title">Hello Kitty满减活动</h3>
+                        <p class="product-price">¥128</p>
+                        <p class="product-description">满200减50，满300减100，多买多省，超值优惠。</p>
+                        <button class="btn add-to-cart" data-id="special6" data-name="Hello Kitty满减活动商品" data-price="128" data-image="images/kitty6.jpg">参与活动</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="background: linear-gradient(135deg, #FFF5F8 0%, #FFD1EA 100%); padding: 60px 40px; border-radius: 30px; margin-bottom: 60px;">
+            <h3 style="color: #FF85B3; font-size: 28px; margin-bottom: 40px; text-align: center;">🎫 优惠券中心</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div style="background: linear-gradient(135deg, #FFB6D9 0%, #FF85B3 100%); padding: 30px; border-radius: 20px; color: #FFFFFF; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 10px; right: 10px; font-size: 60px; opacity: 0.3;">🎫</div>
+                    <h4 style="font-size: 24px; margin-bottom: 15px;">新用户专享券</h4>
+                    <div style="font-size: 48px; font-weight: bold; margin-bottom: 10px;">8折</div>
+                    <p style="margin-bottom: 15px; opacity: 0.9;">首次购物享受8折优惠</p>
+                    <p style="font-size: 14px; opacity: 0.8; margin-bottom: 20px;">有效期至：2026-12-31</p>
+                    <button class="btn" style="background: rgba(255, 255, 255, 0.2); border: 2px solid #FFFFFF; width: 100%;" onclick="receiveCoupon('newuser')">
+                        立即领取
+                    </button>
+                </div>
+
+                <div style="background: linear-gradient(135deg, #FFD1EA 0%, #FFB6D9 100%); padding: 30px; border-radius: 20px; color: #5D4037; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 10px; right: 10px; font-size: 60px; opacity: 0.2;">🚚</div>
+                    <h4 style="font-size: 24px; margin-bottom: 15px;">免运费券</h4>
+                    <div style="font-size: 48px; font-weight: bold; margin-bottom: 10px; color: #FF85B3;">免邮</div>
+                    <p style="margin-bottom: 15px;">全场免运费</p>
+                    <p style="font-size: 14px; opacity: 0.8; margin-bottom: 20px;">有效期至：2026-06-30</p>
+                    <button class="btn" style="background: rgba(255, 255, 255, 0.3); border: 2px solid #FFFFFF; width: 100; color: #5D4037;" onclick="receiveCoupon('freight')">
+                        立即领取
+                    </button>
+                </div>
+
+                <div style="background: linear-gradient(135deg, #FF85B3 0%, #FFB6D9 100%); padding: 30px; border-radius: 20px; color: #FFFFFF; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 10px; right: 10px; font-size: 60px; opacity: 0.3;">💰</div>
+                    <h4 style="font-size: 24px; margin-bottom: 15px;">满减优惠券</h4>
+                    <div style="font-size: 48px; font-weight: bold; margin-bottom: 10px;">¥50</div>
+                    <p style="margin-bottom: 15px; opacity: 0.9;">满200元可用</p>
+                    <p style="font-size: 14px; opacity: 0.8; margin-bottom: 20px;">有效期至：2026-03-31</p>
+                    <button class="btn" style="background: rgba(255, 255, 255, 0.2); border: 2px solid #FFFFFF; width: 100%;" onclick="receiveCoupon('discount')">
+                        立即领取
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3 style="color: #FF85B3; font-size: 28px; margin-bottom: 40px; text-align: center;">🎪 精彩活动</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; margin-bottom: 50px;">
+                <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                    <div style="background: linear-gradient(135deg, #FFD1EA 0%, #FFB6D9 100%); padding: 20px; border-radius: 15px; margin-bottom: 20px; text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 10px;">🎨</div>
+                        <h4 style="color: #FFFFFF; font-size: 20px;">Hello Kitty 绘画比赛</h4>
+                    </div>
+                    <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.6;">
+                        展示你的绘画才华，画出你心中的Hello Kitty。优秀作品将有机会获得丰厚奖品，并在我们的网站上展示。
+                    </p>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <span style="color: #FF85B3; font-size: 14px;">📅 截止日期：2026-02-15</span>
+                        <span style="background: #FFB6D9; color: #FFFFFF; padding: 3px 10px; border-radius: 10px; font-size: 12px;">进行中</span>
+                    </div>
+                    <button class="btn" onclick="showToast('活动报名即将开放！')">立即参与</button>
+                </div>
+
+                <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                    <div style="background: linear-gradient(135deg, #FFB6D9 0%, #FF85B3 100%); padding: 20px; border-radius: 15px; margin-bottom: 20px; text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 10px;">📸</div>
+                        <h4 style="color: #FFFFFF; font-size: 20px;">可爱照片征集</h4>
+                    </div>
+                    <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.6;">
+                        分享你与Hello Kitty的可爱瞬间，无论是商品照片还是创意作品，都有机会赢取精美礼品。
+                    </p>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <span style="color: #FF85B3; font-size: 14px;">📅 截止日期：2026-01-31</span>
+                        <span style="background: #FFD1EA; color: #5D4037; padding: 3px 10px; border-radius: 10px; font-size: 12px;">热门</span>
+                    </div>
+                    <button class="btn" onclick="showToast('上传功能开发中...')">上传作品</button>
+                </div>
+
+                <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                    <div style="background: linear-gradient(135deg, #FF85B3 0%, #FFB6D9 100%); padding: 20px; border-radius: 15px; margin-bottom: 20px; text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 10px;">🎁</div>
+                        <h4 style="color: #FFFFFF; font-size: 20px;">神秘抽奖活动</h4>
+                    </div>
+                    <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.6;">
+                        每日签到即可参与抽奖，iPhone、iPad、Hello Kitty限定商品等丰厚奖品等你来拿！
+                    </p>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <span style="color: #FF85B3; font-size: 14px;">📅 每日可参与</span>
+                        <span style="background: #FF85B3; color: #FFFFFF; padding: 3px 10px; border-radius: 10px; font-size: 12px;">大奖</span>
+                    </div>
+                    <button class="btn" onclick="showToast('抽奖功能即将上线！')">立即抽奖</button>
+                </div>
+
+                <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                    <div style="background: linear-gradient(135deg, #FFD1EA 0%, #FFB6D9 100%); padding: 20px; border-radius: 15px; margin-bottom: 20px; text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 10px;">💝</div>
+                        <h4 style="color: #FFFFFF; font-size: 20px;">生日祝福活动</h4>
+                    </div>
+                    <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.6;">
+                        在生日月购买商品，即可获得神秘的生日礼品和专属优惠券，让Hello Kitty陪你度过特别的生日。
+                    </p>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <span style="color: #FF85B3; font-size: 14px;">📅 生日月专享</span>
+                        <span style="background: #FFB6D9; color: #FFFFFF; padding: 3px 10px; border-radius: 10px; font-size: 12px;">专属</span>
+                    </div>
+                    <button class="btn" onclick="showToast('生日礼品领取中...')">领取礼品</button>
+                </div>
+
+                <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                    <div style="background: linear-gradient(135deg, #FFB6D9 0%, #FF85B3 100%); padding: 20px; border-radius: 15px; margin-bottom: 20px; text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 10px;">🌟</div>
+                        <h4 style="color: #FFFFFF; font-size: 20px;">会员专属日</h4>
+                    </div>
+                    <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.6;">
+                        每月15日为会员专属日，全场商品额外9折，积分双倍，还有专属礼品赠送。成为会员享受更多特权。
+                    </p>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <span style="color: #FF85B3; font-size: 14px;">📅 每月15日</span>
+                        <span style="background: #FF85B3; color: #FFFFFF; padding: 3px 10px; border-radius: 10px; font-size: 12px;">VIP</span>
+                    </div>
+                    <button class="btn" onclick="showToast('会员升级中...')">升级会员</button>
+                </div>
+
+                <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                    <div style="background: linear-gradient(135deg, #FF85B3 0%, #FFB6D9 100%); padding: 20px; border-radius: 15px; margin-bottom: 20px; text-align: center;">
+                        <div style="font-size: 48px; margin-bottom: 10px;">🏆</div>
+                        <h4 style="color: #FFFFFF; font-size: 20px;">积分兑换商城</h4>
+                    </div>
+                    <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.6;">
+                        购物即可累积积分，在积分商城兑换限量版Hello Kitty商品、优惠券和各种精美礼品。
+                    </p>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <span style="color: #FF85B3; font-size: 14px;">📅 长期有效</span>
+                        <span style="background: #FFD1EA; color: #5D4037; padding: 3px 10px; border-radius: 10px; font-size: 12px;">积分</span>
+                    </div>
+                    <button class="btn" onclick="showToast('积分商城即将开放！')">查看商城</button>
+                </div>
+            </div>
+        </section>
+
+        <section style="background: linear-gradient(135deg, #FFB6D9 0%, #FF85B3 100%); padding: 60px 40px; border-radius: 30px; margin-bottom: 60px;">
+            <h3 style="color: #FFFFFF; font-size: 32px; margin-bottom: 30px; text-align: center;">📧 订阅我们</h3>
+            <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <p style="color: #FFFFFF; font-size: 16px; line-height: 1.8; margin-bottom: 30px;">
+                    订阅我们的邮件，第一时间获取最新活动信息、优惠券和独家内容。不要错过任何精彩！
+                </p>
+                <div style="display: flex; max-width: 400px; margin: 0 auto;">
+                    <input type="email" placeholder="请输入你的邮箱地址" style="
+                        flex: 1;
+                        padding: 15px 20px;
+                        border: none;
+                        border-radius: 25px 0 0 25px;
+                        font-size: 16px;
+                        outline: none;
+                    ">
+                    <button class="btn" style="border-radius: 0 25px 25px 0; padding: 15px 25px; font-size: 16px;" onclick="subscribeNewsletter()">
+                        💌 订阅
+                    </button>
+                </div>
+                <p style="color: rgba(255, 255, 255, 0.8); font-size: 12px; margin-top: 15px;">
+                    我们承诺保护你的隐私，绝不会向第三方分享你的信息
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>💖 Hello Kitty World</h3>
+                    <p>致力于为每一位Hello Kitty粉丝提供最优质的商品和服务，让可爱与温暖充满你的生活。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <p><a href="index.html">首页</a></p>
+                    <p><a href="products.html">商品</a></p>
+                    <p><a href="about.html">关于我们</a></p>
+                    <p><a href="special.html">特别活动</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>客户服务</h3>
+                    <p><a href="#">联系我们</a></p>
+                    <p><a href="#">配送说明</a></p>
+                    <p><a href="#">退换政策</a></p>
+                    <p><a href="#">常见问题</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <p>获取最新商品和优惠信息</p>
+                    <p style="margin-top: 10px;">
+                        <span style="margin-right: 15px;">📧</span>
+                        <span style="margin-right: 15px;">📱</span>
+                        <span style="margin-right: 15px;">💌</span>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hello Kitty World. 充满爱与温暖的世界 💕</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <div class="toast" id="toast">操作成功！</div>
+
+    <script src="js/main.js"></script>
+    <script>
+        function receiveCoupon(type) {
+            const currentUser = JSON.parse(localStorage.getItem('helloKittyCurrentUser'));
+            if (!currentUser) {
+                showToast('请先登录后领取优惠券！', 'error');
+                setTimeout(() => {
+                    window.location.href = 'login.html';
+                }, 1500);
+                return;
+            }
+            
+            let couponName = '';
+            switch(type) {
+                case 'newuser':
+                    couponName = '新用户专享8折券';
+                    break;
+                case 'freight':
+                    couponName = '免运费券';
+                    break;
+                case 'discount':
+                    couponName = '满200减50券';
+                    break;
+            }
+            
+            const coupons = JSON.parse(localStorage.getItem('helloKittyCoupons')) || [];
+            const existingCoupon = coupons.find(c => c.userId === currentUser.id && c.type === type);
+            
+            if (existingCoupon) {
+                showToast('您已经领取过该优惠券了！', 'error');
+                return;
+            }
+            
+            const newCoupon = {
+                id: 'coupon_' + Date.now(),
+                userId: currentUser.id,
+                type: type,
+                name: couponName,
+                status: '未使用',
+                receivedAt: new Date().toISOString()
+            };
+            
+            coupons.push(newCoupon);
+            localStorage.setItem('helloKittyCoupons', JSON.stringify(coupons));
+            
+            showToast('优惠券领取成功！');
+        }
+        
+        function subscribeNewsletter() {
+            const email = document.querySelector('input[type="email"]').value;
+            if (!email) {
+                showToast('请输入邮箱地址！', 'error');
+                return;
+            }
+            
+            if (!isValidEmail(email)) {
+                showToast('请输入有效的邮箱地址！', 'error');
+                return;
+            }
+            
+            showToast('订阅成功！感谢您的关注 💌');
+            document.querySelector('input[type="email"]').value = '';
+        }
+        
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+    </script>
+</body>
+</html>

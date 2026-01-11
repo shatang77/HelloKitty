@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户中心 - Hello Kitty 可爱少女主题网站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/kitty8.jpg" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">💖 Hello Kitty World</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li class="dropdown">
+                    <a href="products.html">商品 ⌵</a>
+                    <div class="dropdown-content">
+                        <a href="products.html">全部商品</a>
+                        <a href="products.html?category=plush">毛绒玩具</a>
+                        <a href="products.html?category=accessories">配饰</a>
+                        <a href="products.html?category=stationery">文具</a>
+                    </div>
+                </li>
+                <li><a href="gallery.html">画廊</a></li>
+                <li><a href="video.html">视频</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="special.html">特别活动</a></li>
+                <li><a href="cart.html">购物车</a></li>
+                <li><a href="user.html">我的账户</a></li>
+                
+            </ul>
+            <li class="layout"><a href="#" onclick="logout()">退出</a></li>
+        </nav>
+    </header>
+
+    <div class="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item">
+                <img src="images/user-avatar.jpg" alt="用户中心">
+                <div class="carousel-caption">
+                    <h2>个人中心</h2>
+                    <p>管理你的账户和订单</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner2.jpg" alt="我的订单">
+                <div class="carousel-caption">
+                    <h2>我的订单</h2>
+                    <p>查看你的购买记录</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner3.jpg" alt="会员福利">
+                <div class="carousel-caption">
+                    <h2>会员福利</h2>
+                    <p>享受专属优惠</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-controls carousel-prev">❮</button>
+        <button class="carousel-controls carousel-next">❯</button>
+        <div class="carousel-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+    </div>
+
+    <main class="container">
+        <section>
+            <div class="user-profile">
+                <img src="images/user-avatar.jpg" alt="用户头像" class="user-avatar" id="userAvatar">
+                <h2 class="user-name" id="userName">Hello Kitty 粉丝</h2>
+                <p class="user-email" id="userEmail">kitty@example.com</p>
+                <button class="btn" onclick="editProfile()" style="margin-top: 15px;">编辑资料</button>
+            </div>
+
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="orders">📋 我的订单</button>
+                    <button class="tab-btn" data-tab="favorites">💖 我的收藏</button>
+                    <button class="tab-btn" data-tab="profile">👤 个人信息</button>
+                    <button class="tab-btn" data-tab="address">🏠 收货地址</button>
+                    <button class="tab-btn" data-tab="coupons">🎫 优惠券</button>
+                </div>
+
+                <div id="orders" class="tab-content active">
+                    <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                        <h3 style="color: #FF85B3; margin-bottom: 25px; font-size: 24px;">我的订单</h3>
+                        <div id="ordersList">
+                            <div style="text-align: center; padding: 60px 20px; color: #8D6E63;">
+                                <div style="font-size: 60px; margin-bottom: 20px;">📋</div>
+                                <h3>暂无订单</h3>
+                                <p style="margin-bottom: 25px;">快去选购你喜欢的Hello Kitty商品吧！</p>
+                                <a href="products.html" class="btn">去购物</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="favorites" class="tab-content">
+                    <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                        <h3 style="color: #FF85B3; margin-bottom: 25px; font-size: 24px;">我的收藏</h3>
+                        <div id="favoritesList">
+                            <div style="text-align: center; padding: 60px 20px; color: #8D6E63;">
+                                <div style="font-size: 60px; margin-bottom: 20px;">💖</div>
+                                <h3>暂无收藏</h3>
+                                <p style="margin-bottom: 25px;">收藏你喜欢的商品，方便下次购买</p>
+                                <a href="products.html" class="btn">去收藏</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="profile" class="tab-content">
+                    <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                        <h3 style="color: #FF85B3; margin-bottom: 25px; font-size: 24px;">个人信息</h3>
+                        <form id="profileForm">
+                            <div class="form-group">
+                                <label>👤 用户名</label>
+                                <input type="text" id="profileUsername" name="username" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label>📧 邮箱</label>
+                                <input type="email" id="profileEmail" name="email" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label>📱 手机号码</label>
+                                <input type="tel" id="profilePhone" name="phone" placeholder="请输入手机号码">
+                            </div>
+                            <div class="form-group">
+                                <label>🎂 生日</label>
+                                <input type="date" id="profileBirthday" name="birthday">
+                            </div>
+                            <div class="form-group">
+                                <label>💬 个人简介</label>
+                                <textarea id="profileBio" name="bio" rows="3" placeholder="介绍一下自己吧..." style="
+                                    width: 100%;
+                                    padding: 12px 16px;
+                                    border: 2px solid #FFD1EA;
+                                    border-radius: 10px;
+                                    font-size: 16px;
+                                    transition: all 0.3s ease;
+                                    background: #FFF5F8;
+                                    resize: vertical;
+                                "></textarea>
+                            </div>
+                            <button type="submit" class="btn">保存修改</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div id="address" class="tab-content">
+                    <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+                            <h3 style="color: #FF85B3; font-size: 24px;">收货地址</h3>
+                            <button class="btn" onclick="addAddress()">添加新地址</button>
+                        </div>
+                        <div id="addressList">
+                            <div style="text-align: center; padding: 60px 20px; color: #8D6E63;">
+                                <div style="font-size: 60px; margin-bottom: 20px;">🏠</div>
+                                <h3>暂无收货地址</h3>
+                                <p style="margin-bottom: 25px;">添加收货地址，让商品更快送达</p>
+                                <button class="btn" onclick="addAddress()">添加地址</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="coupons" class="tab-content">
+                    <div style="background: #FFFFFF; padding: 30px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                        <h3 style="color: #FF85B3; margin-bottom: 25px; font-size: 24px;">我的优惠券</h3>
+                        <div id="couponsList">
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                                <div style="background: linear-gradient(135deg, #FFD1EA 0%, #FFB6D9 100%); padding: 25px; border-radius: 15px; color: #FFFFFF; position: relative; overflow: hidden;">
+                                    <div style="position: absolute; top: 10px; right: 10px; font-size: 60px; opacity: 0.3;">🎫</div>
+                                    <h4 style="font-size: 20px; margin-bottom: 10px;">新用户专享券</h4>
+                                    <p style="font-size: 32px; font-weight: bold; margin-bottom: 10px;">8折</p>
+                                    <p style="font-size: 14px; opacity: 0.9; margin-bottom: 15px;">首次购物享受8折优惠</p>
+                                    <p style="font-size: 12px; opacity: 0.8;">有效期至：2026-12-31</p>
+                                </div>
+                                
+                                <div style="background: linear-gradient(135deg, #FFB6D9 0%, #FF85B3 100%); padding: 25px; border-radius: 15px; color: #FFFFFF; position: relative; overflow: hidden;">
+                                    <div style="position: absolute; top: 10px; right: 10px; font-size: 60px; opacity: 0.3;">🚚</div>
+                                    <h4 style="font-size: 20px; margin-bottom: 10px;">免运费券</h4>
+                                    <p style="font-size: 32px; font-weight: bold; margin-bottom: 10px;">免邮</p>
+                                    <p style="font-size: 14px; opacity: 0.9; margin-bottom: 15px;">全场免运费</p>
+                                    <p style="font-size: 12px; opacity: 0.8;">有效期至：2026-06-30</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>💖 Hello Kitty World</h3>
+                    <p>致力于为每一位Hello Kitty粉丝提供最优质的商品和服务，让可爱与温暖充满你的生活。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <p><a href="index.html">首页</a></p>
+                    <p><a href="products.html">商品</a></p>
+                    <p><a href="about.html">关于我们</a></p>
+                    <p><a href="special.html">特别活动</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>客户服务</h3>
+                    <p><a href="#">联系我们</a></p>
+                    <p><a href="#">配送说明</a></p>
+                    <p><a href="#">退换政策</a></p>
+                    <p><a href="#">常见问题</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <p>获取最新商品和优惠信息</p>
+                    <p style="margin-top: 10px;">
+                        <span style="margin-right: 15px;">📧</span>
+                        <span style="margin-right: 15px;">📱</span>
+                        <span style="margin-right: 15px;">💌</span>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hello Kitty World. 充满爱与温暖的世界 💕</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <div class="toast" id="toast">操作成功！</div>
+
+    <script src="js/main.js"></script>
+    <script>
+        function logout() {
+            localStorage.removeItem('helloKittyCurrentUser');
+            showToast('已退出登录');
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 1000);
+        }
+        
+        function editProfile() {
+            const inputs = document.querySelectorAll('#profileForm input, #profileForm textarea');
+            inputs.forEach(input => {
+                if (input.name !== 'username' && input.name !== 'email') {
+                    input.readOnly = false;
+                    input.style.borderColor = '#FFB6D9';
+                }
+            });
+            
+            const submitBtn = document.querySelector('#profileForm button[type="submit"]');
+            submitBtn.style.display = 'block';
+            submitBtn.textContent = '保存修改';
+            showToast('可以编辑个人信息了');
+        }
+        
+        function addAddress() {
+            showToast('添加地址功能开发中...');
+        }
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentUser = JSON.parse(localStorage.getItem('helloKittyCurrentUser'));
+            
+            if (!currentUser) {
+                showToast('请先登录！', 'error');
+                setTimeout(() => {
+                    window.location.href = 'login.html';
+                }, 1500);
+                return;
+            }
+            
+            document.getElementById('userName').textContent = currentUser.username;
+            document.getElementById('userEmail').textContent = currentUser.email;
+            document.getElementById('profileUsername').value = currentUser.username;
+            document.getElementById('profileEmail').value = currentUser.email;
+            
+            if (currentUser.phone) {
+                document.getElementById('profilePhone').value = currentUser.phone;
+            }
+            if (currentUser.birthday) {
+                document.getElementById('profileBirthday').value = currentUser.birthday;
+            }
+            if (currentUser.bio) {
+                document.getElementById('profileBio').value = currentUser.bio;
+            }
+            
+            const orders = JSON.parse(localStorage.getItem('helloKittyOrders')) || [];
+            const userOrders = orders.filter(order => order.userId === currentUser.id);
+            
+            if (userOrders.length > 0) {
+                const ordersList = document.getElementById('ordersList');
+                ordersList.innerHTML = userOrders.map(order => `
+                    <div style="border: 2px solid #FFD1EA; border-radius: 15px; padding: 20px; margin-bottom: 20px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                            <span style="font-weight: bold; color: #5D4037;">订单号：${order.id}</span>
+                            <span style="color: #FF85B3; font-weight: bold;">¥${order.total.toFixed(2)}</span>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            ${order.items.map(item => `
+                                <div style="display: flex; align-items: center; margin-bottom: 10px;">
+                                    <img src="${item.image}" alt="${item.name}" style="width: 50px; height: 50px; object-fit: cover; border-radius: 8px; margin-right: 15px;">
+                                    <div style="flex: 1;">
+                                        <div style="color: #5D4037; font-weight: bold;">${item.name}</div>
+                                        <div style="color: #8D6E63; font-size: 14px;">数量：${item.quantity} × ¥${item.price}</div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="color: #8D6E63; font-size: 14px;">下单时间：${new Date(order.createdAt).toLocaleString()}</span>
+                            <span style="background: #FFB6D9; color: #FFFFFF; padding: 5px 15px; border-radius: 15px; font-size: 12px;">${order.status}</span>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            
+            document.getElementById('profileForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const updatedUser = {
+                    ...currentUser,
+                    phone: document.getElementById('profilePhone').value,
+                    birthday: document.getElementById('profileBirthday').value,
+                    bio: document.getElementById('profileBio').value
+                };
+                
+                localStorage.setItem('helloKittyCurrentUser', JSON.stringify(updatedUser));
+                
+                const users = JSON.parse(localStorage.getItem('helloKittyUsers')) || [];
+                const userIndex = users.findIndex(u => u.id === currentUser.id);
+                if (userIndex !== -1) {
+                    users[userIndex] = updatedUser;
+                    localStorage.setItem('helloKittyUsers', JSON.stringify(users));
+                }
+                
+                showToast('个人信息已更新！');
+                
+                const inputs = document.querySelectorAll('#profileForm input, #profileForm textarea');
+                inputs.forEach(input => {
+                    if (input.name !== 'username' && input.name !== 'email') {
+                        input.readOnly = true;
+                        input.style.borderColor = '#FFD1EA';
+                    }
+                });
+                
+                const submitBtn = document.querySelector('#profileForm button[type="submit"]');
+                submitBtn.textContent = '编辑资料';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品详情 - Hello Kitty 可爱少女主题网站</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/kitty8.jpg" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">💖 Hello Kitty World</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li class="dropdown">
+                    <a href="products.html">商品 ⌵</a>
+                    <div class="dropdown-content">
+                        <a href="products.html">全部商品</a>
+                        <a href="products.html?category=plush">毛绒玩具</a>
+                        <a href="products.html?category=accessories">配饰</a>
+                        <a href="products.html?category=stationery">文具</a>
+                    </div>
+                </li>
+                <li><a href="gallery.html">画廊</a></li>
+                <li><a href="video.html">视频</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="special.html">特别活动</a></li>
+                <li><a href="cart.html">购物车</a></li>
+                <li><a href="login.html">登录</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item">
+                <img src="images/banner1.jpg" alt="商品详情">
+                <div class="carousel-caption">
+                    <h2>精选商品</h2>
+                    <p>品质保证，可爱满分</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner2.jpg" alt="商品展示">
+                <div class="carousel-caption">
+                    <h2>精美设计</h2>
+                    <p>每一个细节都充满爱</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner3.jpg" alt="用户评价">
+                <div class="carousel-caption">
+                    <h2>用户好评</h2>
+                    <p>万千少女的可爱选择</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-controls carousel-prev">❮</button>
+        <button class="carousel-controls carousel-next">❯</button>
+        <div class="carousel-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+    </div>
+
+    <main class="container">
+        <section>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); gap: 50px; margin-bottom: 60px;">
+                <div>
+                    <div style="background: #FFFFFF; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 40px rgba(255, 182, 217, 0.2); margin-bottom: 30px;">
+                        <img src="images/kitty1.jpg" alt="Hello Kitty 商品" style="width: 100%; height: 500px; object-fit: cover;" id="mainProductImage">
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px;">
+                        <img src="images/kitty1.jpg" alt="商品图1" style="width: 100%; height: 80px; object-fit: cover; border-radius: 10px; cursor: pointer; border: 2px solid #FFD1EA;" onclick="changeMainImage(this.src)">
+                        <img src="images/kitty2.jpg" alt="商品图2" style="width: 100%; height: 80px; object-fit: cover; border-radius: 10px; cursor: pointer; border: 2px solid #FFD1EA;" onclick="changeMainImage(this.src)">
+                        <img src="images/kitty3.jpg" alt="商品图3" style="width: 100%; height: 80px; object-fit: cover; border-radius: 10px; cursor: pointer; border: 2px solid #FFD1EA;" onclick="changeMainImage(this.src)">
+                        <img src="images/kitty4.jpg" alt="商品图4" style="width: 100%; height: 80px; object-fit: cover; border-radius: 10px; cursor: pointer; border: 2px solid #FFD1EA;" onclick="changeMainImage(this.src)">
+                    </div>
+                </div>
+
+                <div>
+                    <h1 style="color: #FF85B3; font-size: 32px; margin-bottom: 15px; font-family: 'Dancing Script', cursive;">超萌Hello Kitty毛绒玩具</h1>
+                    <div style="margin-bottom: 25px;">
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                            <p style="color: #FF5757; font-size: 36px; font-weight: bold;">¥128</p>
+                            <p style="color: #8D6E63; font-size: 20px; text-decoration: line-through;">¥168</p>
+                            <span style="background: #FF5757; color: #FFFFFF; padding: 5px 10px; border-radius: 15px; font-size: 14px; font-weight: bold;">限时优惠</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
+                            <div style="color: #FFD700;">⭐⭐⭐⭐⭐</div>
+                            <span style="color: #8D6E63; font-size: 14px;">(1,234 评价)</span>
+                        </div>
+                    </div>
+
+                    <div style="background: #FFF5F8; padding: 20px; border-radius: 15px; margin-bottom: 25px;">
+                        <h4 style="color: #FF85B3; margin-bottom: 15px; font-size: 18px;">✨ 商品特色</h4>
+                        <ul style="color: #5D4037; line-height: 1.8;">
+                            <li>🧸 超柔软材质，触感舒适</li>
+                            <li>🎀 精美刺绣，细节完美</li>
+                            <li>💖 可爱造型，萌化你的心</li>
+                            <li>🎁 精美包装，送礼首选</li>
+                            <li>✅ 品质保证，安全无害</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-bottom: 25px;">
+                        <h4 style="color: #5D4037; margin-bottom: 15px; font-size: 16px;">📏 规格选择</h4>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <button class="btn btn-secondary" style="background: #FFB6D9; color: #FFFFFF; border-color: #FFB6D9;">小号 (30cm)</button>
+                            <button class="btn btn-secondary">中号 (50cm)</button>
+                            <button class="btn btn-secondary">大号 (70cm)</button>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 25px;">
+                        <h4 style="color: #5D4037; margin-bottom: 15px; font-size: 16px;">🎨 颜色选择</h4>
+                        <div style="display: flex; gap: 10px;">
+                            <button style="
+                                width: 40px;
+                                height: 40px;
+                                border-radius: 50%;
+                                border: 3px solid #FFB6D9;
+                                background: #FFFFFF;
+                                cursor: pointer;
+                                position: relative;
+                            ">
+                                <span style="font-size: 20px;">🤍</span>
+                            </button>
+                            <button style="
+                                width: 40px;
+                                height: 40px;
+                                border-radius: 50%;
+                                border: 3px solid #FFD1EA;
+                                background: #FFB6D9;
+                                cursor: pointer;
+                            "></button>
+                            <button style="
+                                width: 40px;
+                                height: 40px;
+                                border-radius: 50%;
+                                border: 3px solid #FFD1EA;
+                                background: #FF85B3;
+                                cursor: pointer;
+                            "></button>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 30px;">
+                        <h4 style="color: #5D4037; margin-bottom: 15px; font-size: 16px;">📦 数量</h4>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <button class="quantity-btn" onclick="updateQuantity(-1)">-</button>
+                            <span style="font-size: 18px; font-weight: bold; min-width: 40px; text-align: center;" id="quantity">1</span>
+                            <button class="quantity-btn" onclick="updateQuantity(1)">+</button>
+                            <span style="color: #8D6E63; font-size: 14px;">库存充足</span>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; margin-bottom: 30px; flex-wrap: wrap;">
+                        <button class="btn" style="flex: 1; min-width: 200px; padding: 15px; font-size: 18px;" onclick="addToCart()">
+                            🛒 加入购物车
+                        </button>
+                        <button class="btn btn-secondary" style="flex: 1; min-width: 200px; padding: 15px; font-size: 18px;" onclick="buyNow()">
+                            💖 立即购买
+                        </button>
+                    </div>
+
+                    <div style="background: #FFF5F8; padding: 20px; border-radius: 15px;">
+                        <h4 style="color: #FF85B3; margin-bottom: 15px; font-size: 16px;">🚚 配送信息</h4>
+                        <div style="color: #5D4037; font-size: 14px; line-height: 1.8;">
+                            <p>✅ 满199元免运费</p>
+                            <p>📦 预计3-5天送达</p>
+                            <p>↩️ 7天无理由退换</p>
+                            <p>💝 支持礼品包装</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="description">📋 商品详情</button>
+                    <button class="tab-btn" data-tab="reviews">💬 用户评价</button>
+                    <button class="tab-btn" data-tab="related">🤝 相关推荐</button>
+                </div>
+
+                <div id="description" class="tab-content active">
+                    <div style="background: #FFFFFF; padding: 40px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                        <h3 style="color: #FF85B3; margin-bottom: 25px; font-size: 24px;">商品详细介绍</h3>
+                        <div style="color: #5D4037; line-height: 1.8; font-size: 16px;">
+                            <p style="margin-bottom: 20px;">
+                                这款超萌的Hello Kitty毛绒玩具是每个少女心中的梦想。采用高品质的超柔软面料制作，触感细腻舒适，让你忍不住想要一直抱着它。
+                            </p>
+                            <p style="margin-bottom: 20px;">
+                                每一个细节都经过精心设计和制作，从Hello Kitty标志性的红色蝴蝶结，到她可爱的大眼睛和小鼻子，都展现出了最高的工艺水准。精致的刺绣工艺确保了图案的清晰度和持久性。
+                            </p>
+                            <p style="margin-bottom: 20px;">
+                                这款毛绒玩具不仅是一个可爱的装饰品，更是一个温暖的陪伴。无论是放在床上、沙发上，还是办公桌上，都能为你的空间增添一份温馨和可爱。
+                            </p>
+                            <p style="margin-bottom: 30px;">
+                                采用环保安全的材料制作，通过了严格的质量检测，适合所有年龄段的朋友。精美的包装让它成为送礼的完美选择，无论是生日、节日还是纪念日，都能给收礼人带来惊喜和快乐。
+                            </p>
+                            
+                            <h4 style="color: #FF85B3; margin-bottom: 15px; font-size: 20px;">产品参数</h4>
+                            <div style="background: #FFF5F8; padding: 20px; border-radius: 15px; margin-bottom: 30px;">
+                                <table style="width: 100%; border-collapse: collapse;">
+                                    <tr style="border-bottom: 1px solid #FFD1EA;">
+                                        <td style="padding: 10px 0; font-weight: bold; color: #8D6E63;">品牌</td>
+                                        <td style="padding: 10px 0;">Hello Kitty Official</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid #FFD1EA;">
+                                        <td style="padding: 10px 0; font-weight: bold; color: #8D6E63;">材质</td>
+                                        <td style="padding: 10px 0;">超柔软短毛绒 + PP棉填充</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid #FFD1EA;">
+                                        <td style="padding: 10px 0; font-weight: bold; color: #8D6E63;">尺寸</td>
+                                        <td style="padding: 10px 0;">小号30cm / 中号50cm / 大号70cm</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid #FFD1EA;">
+                                        <td style="padding: 10px 0; font-weight: bold; color: #8D6E63;">颜色</td>
+                                        <td style="padding: 10px 0;">白色主体 + 红色蝴蝶结</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid #FFD1EA;">
+                                        <td style="padding: 10px 0; font-weight: bold; color: #8D6E63;">适用年龄</td>
+                                        <td style="padding: 10px 0;">全年龄段</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 10px 0; font-weight: bold; color: #8D6E63;">包装</td>
+                                        <td style="padding: 10px 0;">精美礼品盒包装</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="reviews" class="tab-content">
+                    <div style="background: #FFFFFF; padding: 40px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                        <h3 style="color: #FF85B3; margin-bottom: 25px; font-size: 24px;">用户评价 (1,234)</h3>
+                        
+                        <div style="margin-bottom: 30px;">
+                            <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
+                                <div style="text-align: center;">
+                                    <div style="font-size: 48px; color: #FF85B3; font-weight: bold;">4.9</div>
+                                    <div style="color: #FFD700; font-size: 24px; margin-bottom: 5px;">⭐⭐⭐⭐⭐</div>
+                                    <p style="color: #8D6E63; font-size: 14px;">综合评分</p>
+                                </div>
+                                <div style="flex: 1;">
+                                    <div style="display: flex; align-items: center; margin-bottom: 8px;">
+                                        <span style="margin-right: 10px; color: #8D6E63; font-size: 14px;">5星</span>
+                                        <div style="flex: 1; height: 8px; background: #FFD1EA; border-radius: 4px; overflow: hidden;">
+                                            <div style="width: 85%; height: 100%; background: #FFD700; border-radius: 4px;"></div>
+                                        </div>
+                                        <span style="margin-left: 10px; color: #8D6E63; font-size: 14px;">85%</span>
+                                    </div>
+                                    <div style="display: flex; align-items: center; margin-bottom: 8px;">
+                                        <span style="margin-right: 10px; color: #8D6E63; font-size: 14px;">4星</span>
+                                        <div style="flex: 1; height: 8px; background: #FFD1EA; border-radius: 4px; overflow: hidden;">
+                                            <div style="width: 12%; height: 100%; background: #FFD700; border-radius: 4px;"></div>
+                                        </div>
+                                        <span style="margin-left: 10px; color: #8D6E63; font-size: 14px;">12%</span>
+                                    </div>
+                                    <div style="display: flex; align-items: center; margin-bottom: 8px;">
+                                        <span style="margin-right: 10px; color: #8D6E63; font-size: 14px;">3星</span>
+                                        <div style="flex: 1; height: 8px; background: #FFD1EA; border-radius: 4px; overflow: hidden;">
+                                            <div style="width: 2%; height: 100%; background: #FFD700; border-radius: 4px;"></div>
+                                        </div>
+                                        <span style="margin-left: 10px; color: #8D6E63; font-size: 14px;">2%</span>
+                                    </div>
+                                    <div style="display: flex; align-items: center; margin-bottom: 8px;">
+                                        <span style="margin-right: 10px; color: #8D6E63; font-size: 14px;">2星</span>
+                                        <div style="flex: 1; height: 8px; background: #FFD1EA; border-radius: 4px; overflow: hidden;">
+                                            <div style="width: 1%; height: 100%; background: #FFD700; border-radius: 4px;"></div>
+                                        </div>
+                                        <span style="margin-left: 10px; color: #8D6E63; font-size: 14px;">1%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="border-top: 2px solid #FFD1EA; padding-top: 30px;">
+                            <div style="margin-bottom: 25px; padding-bottom: 25px; border-bottom: 1px solid #FFD1EA;">
+                                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                    <img src="images/user-avatar.jpg" alt="用户头像" style="width: 50px; height: 50px; border-radius: 50%;">
+                                    <div>
+                                        <h5 style="color: #5D4037; margin-bottom: 5px;">小雨</h5>
+                                        <div style="color: #FFD700; font-size: 14px;">⭐⭐⭐⭐⭐</div>
+                                    </div>
+                                    <span style="color: #8D6E63; font-size: 12px; margin-left: auto;">2026-01-15</span>
+                                </div>
+                                <p style="color: #5D4037; line-height: 1.6;">
+                                    超级可爱的Hello Kitty！质量非常好，面料超级柔软，抱着它睡觉感觉特别安心。包装也很精美，送人很有面子。强烈推荐！
+                                </p>
+                            </div>
+
+                            <div style="margin-bottom: 25px; padding-bottom: 25px; border-bottom: 1px solid #FFD1EA;">
+                                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                    <img src="images/user-avatar.jpg" alt="用户头像" style="width: 50px; height: 50px; border-radius: 50%;">
+                                    <div>
+                                        <h5 style="color: #5D4037; margin-bottom: 5px;">甜甜</h5>
+                                        <div style="color: #FFD700; font-size: 14px;">⭐⭐⭐⭐⭐</div>
+                                    </div>
+                                    <span style="color: #8D6E63; font-size: 12px; margin-left: auto;">2026-01-12</span>
+                                </div>
+                                <p style="color: #5D4037; line-height: 1.6;">
+                                    物流很快，客服态度也很好。Hello Kitty的做工很精致，没有任何线头，填充物也很饱满。女儿非常喜欢，每天都要抱着睡觉。
+                                </p>
+                            </div>
+
+                            <div style="margin-bottom: 25px; padding-bottom: 25px; border-bottom: 1px solid #FFD1EA;">
+                                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                    <img src="images/user-avatar.jpg" alt="用户头像" style="width: 50px; height: 50px; border-radius: 50%;">
+                                    <div>
+                                        <h5 style="color: #5D4037; margin-bottom: 5px;">喵喵</h5>
+                                        <div style="color: #FFD700; font-size: 14px;">⭐⭐⭐⭐⭐</div>
+                                    </div>
+                                    <span style="color: #8D6E63; font-size: 12px; margin-left: auto;">2026-01-10</span>
+                                </div>
+                                <p style="color: #5D4037; line-height: 1.6;">
+                                    比想象中的还要可爱！面料真的很柔软，颜色也很正，没有任何异味。包装特别精美，送人绝对有面子。已经是回头客了，准备再买一个。
+                                </p>
+                            </div>
+
+                            <div style="text-align: center;">
+                                <button class="btn btn-secondary" onclick="showToast('更多评价加载中...')">
+                                    查看更多评价
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="related" class="tab-content">
+                    <div style="background: #FFFFFF; padding: 40px; border-radius: 20px; box-shadow: 0 8px 32px rgba(255, 182, 217, 0.2);">
+                        <h3 style="color: #FF85B3; margin-bottom: 25px; font-size: 24px;">相关推荐</h3>
+                        <div class="product-grid">
+                            <div class="product-card">
+                                <img src="images/kitty7.jpg" alt="Hello Kitty马克杯">
+                                <div class="product-info">
+                                    <h3 class="product-title">Hello Kitty马克杯</h3>
+                                    <p class="product-price">¥58</p>
+                                    <p class="product-description">可爱的Hello Kitty马克杯，让喝水更有趣。</p>
+                                    <button class="btn add-to-cart" data-id="7" data-name="Hello Kitty马克杯" data-price="58" data-image="images/kitty7.jpg">加入购物车</button>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="images/kitty8.jpg" alt="Hello Kitty钥匙扣">
+                                <div class="product-info">
+                                    <h3 class="product-title">Hello Kitty钥匙扣</h3>
+                                    <p class="product-price">¥35</p>
+                                    <p class="product-description">精美的Hello Kitty钥匙扣，随身携带可爱。</p>
+                                    <button class="btn add-to-cart" data-id="8" data-name="Hello Kitty钥匙扣" data-price="35" data-image="images/kitty8.jpg">加入购物车</button>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="images/kitty9.jpg" alt="Hello Kitty文具套装">
+                                <div class="product-info">
+                                    <h3 class="product-title">Hello Kitty文具套装</h3>
+                                    <p class="product-price">¥68</p>
+                                    <p class="product-description">可爱的Hello Kitty文具套装，学习更有趣。</p>
+                                    <button class="btn add-to-cart" data-id="9" data-name="Hello Kitty文具套装" data-price="68" data-image="images/kitty9.jpg">加入购物车</button>
+                                </div>
+                            </div>
+
+                            <div class="product-card">
+                                <img src="images/kitty10.jpg" alt="Hello Kitty笔袋">
+                                <div class="product-info">
+                                    <h3 class="product-title">Hello Kitty笔袋</h3>
+                                    <p class="product-price">¥42</p>
+                                    <p class="product-description">精美的Hello Kitty笔袋，容量大设计美。</p>
+                                    <button class="btn add-to-cart" data-id="10" data-name="Hello Kitty笔袋" data-price="42" data-image="images/kitty10.jpg">加入购物车</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>💖 Hello Kitty World</h3>
+                    <p>致力于为每一位Hello Kitty粉丝提供最优质的商品和服务，让可爱与温暖充满你的生活。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <p><a href="index.html">首页</a></p>
+                    <p><a href="products.html">商品</a></p>
+                    <p><a href="about.html">关于我们</a></p>
+                    <p><a href="special.html">特别活动</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>客户服务</h3>
+                    <p><a href="#">联系我们</a></p>
+                    <p><a href="#">配送说明</a></p>
+                    <p><a href="#">退换政策</a></p>
+                    <p><a href="#">常见问题</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <p>获取最新商品和优惠信息</p>
+                    <p style="margin-top: 10px;">
+                        <span style="margin-right: 15px;">📧</span>
+                        <span style="margin-right: 15px;">📱</span>
+                        <span style="margin-right: 15px;">💌</span>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hello Kitty World. 充满爱与温暖的世界 💕</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <div class="toast" id="toast">操作成功！</div>
+
+    <script src="js/main.js"></script>
+    <script>
+        let currentQuantity = 1;
+        
+        function changeMainImage(src) {
+            document.getElementById('mainProductImage').src = src;
+        }
+        
+        function updateQuantity(change) {
+            currentQuantity += change;
+            if (currentQuantity < 1) currentQuantity = 1;
+            if (currentQuantity > 99) currentQuantity = 99;
+            document.getElementById('quantity').textContent = currentQuantity;
+        }
+        
+        function addToCart() {
+            const product = {
+                id: 'detail_product',
+                name: '超萌Hello Kitty毛绒玩具',
+                price: 128,
+                image: 'images/kitty1.jpg',
+                quantity: currentQuantity
+            };
+            
+            let cart = JSON.parse(localStorage.getItem('helloKittyCart')) || [];
+            const existingItem = cart.find(item => item.id === product.id);
+            
+            if (existingItem) {
+                existingItem.quantity += currentQuantity;
+            } else {
+                cart.push(product);
+            }
+            
+            localStorage.setItem('helloKittyCart', JSON.stringify(cart));
+            showToast(`已成功加入 ${currentQuantity} 件商品到购物车！`);
+        }
+        
+        function buyNow() {
+            const currentUser = JSON.parse(localStorage.getItem('helloKittyCurrentUser'));
+            if (!currentUser) {
+                showToast('请先登录后再购买！', 'error');
+                setTimeout(() => {
+                    window.location.href = 'login.html';
+                }, 1500);
+                return;
+            }
+            
+            addToCart();
+            setTimeout(() => {
+                window.location.href = 'cart.html';
+            }, 1000);
+        }
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = urlParams.get('id');
+            
+            if (productId) {
+                document.querySelector('.product-title').textContent = '商品 ' + productId;
+            }
+        });
+    </script>
+</body>
+</html>
